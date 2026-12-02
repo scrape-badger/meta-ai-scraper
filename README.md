@@ -151,7 +151,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (3 KB)
+[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (4 KB)
 
 ### List assistant modes
 
@@ -191,10 +191,10 @@ A real response from `GET /v1/meta-ai/ask`, trimmed to the first items of each l
 
 ```json
 {
-  "answer": "In 2026, there isn't one winner for everyone — it depends whether you want the best all-rounder, the absolute quietest ANC, or the best fit for your phone. Here's how the consensus breaks down:\n\n### Best Overall: Sony WH…",
-  "conversation_id": "079e5bfd-7d8b-4c79-9b48-d8b19b869211",
+  "answer": "In 2026, there isn't one winner for everyone — it depends on whether you want the best all-rounder, the absolute quietest ANC, the best Apple integration, or the best value.\n\nThe consensus across most 2026 roundups is cl…",
+  "conversation_id": "bb009fdb-767a-4bc2-bed1-264e90147aa8",
   "mode": "default",
-  "elapsed_ms": 11934
+  "elapsed_ms": 18417
 }
 ```
 
